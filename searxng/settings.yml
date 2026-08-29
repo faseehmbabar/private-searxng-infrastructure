@@ -1,0 +1,35 @@
+use_default_settings: true
+
+general:
+  debug: false
+  instance_name: "My Private Search Engine"
+
+search:
+  safe_search: 1              # 0 = None, 1 = Moderate, 2 = Strict
+  autocomplete: "google"      # Pulls fast search suggestions as you type
+  default_lang: "en-PK"       # Tailors global query language parameters
+
+server:
+  port: 8080
+  bind_address: "0.0.0.0"     # Allows docker container interfaces to listen globally
+  image_proxy: true           # Proxies all images through your server so Google/Bing can't track your IP when viewing image results
+
+ui:
+  theme: simple               # Lightweight, responsive frontend template
+  results_on_new_tab: true    # Automatically opens clicked links in a new browser tab
+
+engines:
+  - name: google
+    engine: google
+    shortcut: g
+    timeout: 3.0
+  - name: bing
+    engine: bing
+    shortcut: b
+  - name: duckduckgo
+    engine: ddg
+    shortcut: d
+  - name: wikipedia
+    engine: wikipedia
+    shortcut: w
+
