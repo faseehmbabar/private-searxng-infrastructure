@@ -13,8 +13,7 @@ A highly optimized, custom metasearch platform containerized locally via Docker 
 
 ```bash
 # Clone the repository workspace
-git clone https://github.com
-cd private-searxng-infrastructure
+git clone https://github.comcd private-searxng-infrastructure
 
 # Spin up the microservice orchestration in the background
 docker compose up -d
